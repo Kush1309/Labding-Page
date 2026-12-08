@@ -16,12 +16,12 @@ const DEVELOPERS = [
   {
     id: 'om',
     name: 'Om Srivastava',
-    badge: 'SENIOR DEVELOPER',
+    badge: 'DEVELOPER',
     image: '/images/team/om.png',
-    imageAlt: 'Om Srivastava - Senior Developer',
+    imageAlt: 'Om Srivastava - Developer',
     animationClass: 'dev-float-diagonal-om',
     intro:
-      'Om Srivastava is a Senior Developer with a background in Computer Science and Engineering from Lovely Professional University. He brings professional experience from EduLeverage and freelance web development projects, focusing on building modern, responsive and user-friendly web experiences. He enjoys turning ideas into practical digital solutions through thoughtful design and clean implementation.',
+      'Om Srivastava is a Developer with a background in Computer Science and Engineering from Lovely Professional University. He brings professional experience from EduLeverage and freelance web development projects, focusing on building modern, responsive and user-friendly web experiences. He enjoys turning ideas into practical digital solutions through thoughtful design and clean implementation.',
     details: [
       {
         id: 'edu',
@@ -66,12 +66,12 @@ const DEVELOPERS = [
   {
     id: 'kushagra',
     name: 'Kushagra Saxena',
-    badge: 'SENIOR DEVELOPER',
+    badge: 'DEVELOPER',
     image: BRAND_CONFIG.profile.kushagraPhotoPath || '/images/team/kushagra.jpg',
-    imageAlt: 'Kushagra Saxena - Senior Developer',
+    imageAlt: 'Kushagra Saxena - Developer',
     animationClass: 'dev-float-diagonal-kushagra',
     intro:
-      'Kushagra Saxena is a Senior Developer with a background in Computer Science and Engineering at Lovely Professional University. He has professional experience at EduLeverage and has also worked on freelance web development projects. He enjoys building modern websites, developing practical digital products and creating responsive user experiences that combine functionality with attractive design.',
+      'Kushagra Saxena is a Developer with a background in Computer Science and Engineering at Lovely Professional University. He has professional experience at EduLeverage and has also worked on freelance web development projects. He enjoys building modern websites, developing practical digital products and creating responsive user experiences that combine functionality with attractive design.',
     details: [
       {
         id: 'edu',

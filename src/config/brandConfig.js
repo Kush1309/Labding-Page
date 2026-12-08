@@ -60,7 +60,7 @@ export const BRAND_CONFIG = {
   profile: {
     kushagraPhotoPath: '/images/team/kushagra.jpg',
     fallbackInitials: 'KS',
-    kushagraAlt: 'Kushagra Saxena - Senior Developer & Founder',
+    kushagraAlt: 'Kushagra Saxena - Developer & Founder',
   },
 
   // Footer & Legal
